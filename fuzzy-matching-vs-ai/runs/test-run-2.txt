@@ -1,0 +1,62 @@
+
+rules only: right 144, wrong 1, open/review 95 of 240; same four questions: right 64, wrong 1, open 95 of 160; LLM calls 0, 0s
+    phone      {'right': 40}
+    email_ok   {'right': 40}
+    state      {'right': 39, 'open': 1}
+    account    {'right': 9, 'open': 31}
+    level      {'right': 15, 'open': 24, 'wrong': 1}
+    plausible  {'open': 39, 'right': 1}
+    by layer {'rules': {'right': 143, 'wrong': 1}}
+
+rules + fuzzy: right 154, wrong 2, open/review 84 of 240; same four questions: right 74, wrong 2, open 84 of 160; LLM calls 0, 0s
+    phone      {'right': 40}
+    email_ok   {'right': 40}
+    state      {'right': 39, 'open': 1}
+    account    {'right': 19, 'open': 20, 'wrong': 1}
+    level      {'right': 15, 'open': 24, 'wrong': 1}
+    plausible  {'open': 39, 'right': 1}
+    by layer {'rules': {'right': 143, 'wrong': 1}, 'fuzzy': {'right': 10, 'wrong': 1}}
+
+all three: right 231, wrong 8, open/review 1 of 240; same four questions: right 151, wrong 8, open 1 of 160; LLM calls 39, 40s
+    phone      {'right': 40}
+    email_ok   {'right': 40}
+    state      {'right': 40}
+    account    {'right': 35, 'wrong': 4, 'open': 1}
+    level      {'right': 37, 'wrong': 3}
+    plausible  {'right': 39, 'wrong': 1}
+    by layer {'rules': {'right': 143, 'wrong': 1}, 'llm': {'right': 78, 'wrong': 6}, 'fuzzy': {'right': 10, 'wrong': 1}}
+    miss ('S02', 'level', 'want director', 'got manager', 'llm')
+    miss ('S06', 'account', 'want NEW', 'got A03', 'llm')
+    miss ('S08', 'level', 'want director', 'got manager', 'rules')
+    miss ('S10', 'account', 'want REVIEW', 'got A05', 'llm')
+    miss ('S12', 'level', 'want staff', 'got manager', 'llm')
+    miss ('S18', 'account', 'want NEW', 'got REVIEW', 'llm')
+    miss ('S20', 'account', 'want NEW', 'got A13', 'llm')
+    miss ('S26', 'account', 'want NEW', 'got A17', 'fuzzy')
+    miss ('S38', 'plausible', 'want 0', 'got 1', 'llm')
+
+llm only: right 143, wrong 16, open/review 81 of 240; same four questions: right 143, wrong 16, open 1 of 160; LLM calls 40, 64s
+    phone      {'open': 40}
+    email_ok   {'open': 40}
+    state      {'right': 40}
+    account    {'right': 29, 'wrong': 10, 'open': 1}
+    level      {'right': 35, 'wrong': 5}
+    plausible  {'right': 39, 'wrong': 1}
+    by layer {'llm': {'right': 143, 'wrong': 16}}
+    miss ('S02', 'level', 'want director', 'got manager', 'llm')
+    miss ('S04', 'account', 'want A02', 'got A24', 'llm')
+    miss ('S06', 'account', 'want NEW', 'got A03', 'llm')
+    miss ('S08', 'level', 'want director', 'got manager', 'llm')
+    miss ('S09', 'account', 'want A06', 'got A04', 'llm')
+    miss ('S10', 'account', 'want REVIEW', 'got A04', 'llm')
+    miss ('S12', 'account', 'want A08', 'got A07', 'llm')
+    miss ('S18', 'account', 'want NEW', 'got A12', 'llm')
+    miss ('S18', 'level', 'want executive', 'got unknown', 'llm')
+    miss ('S20', 'account', 'want NEW', 'got A13', 'llm')
+    miss ('S22', 'level', 'want manager', 'got unknown', 'llm')
+    miss ('S25', 'account', 'want A17', 'got A13', 'llm')
+    miss ('S26', 'account', 'want NEW', 'got A17', 'llm')
+    miss ('S31', 'account', 'want NEW', 'got A20', 'llm')
+    miss ('S31', 'plausible', 'want 0', 'got 1', 'llm')
+    miss ('S34', 'level', 'want executive', 'got manager', 'llm')
+    miss ('S38', 'account', 'want NEW', 'got REVIEW', 'llm')

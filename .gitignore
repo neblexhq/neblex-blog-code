@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.DS_Store
+# new runs write results-*.json and answers-*.json next to the scripts
+/*/results-*.json
+/*/v2-second-field/answers-*.json

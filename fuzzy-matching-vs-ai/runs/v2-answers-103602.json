@@ -1,0 +1,362 @@
+[
+[
+"U01",
+"Tarnwick Trading Group",
+"variant",
+"A01",
+"A01",
+"fuzzy",
+"A01"
+],
+[
+"U02",
+"Tarnwood Trading Inc",
+"look-alike",
+"NEW",
+"A01",
+"llm",
+"REVIEW"
+],
+[
+"U03",
+"Blue Marlow Logistic",
+"typo",
+"A02",
+"A02",
+"fuzzy",
+"A02"
+],
+[
+"U04",
+"Blue Marlin Logistics",
+"look-alike",
+"NEW",
+"A02",
+"fuzzy",
+"REVIEW"
+],
+[
+"U05",
+"Cedar Vane Dental Grp",
+"variant, free email",
+"A03",
+"A03",
+"fuzzy",
+"REVIEW"
+],
+[
+"U06",
+"Cedar Vale Dental Group",
+"look-alike",
+"NEW",
+"A03",
+"fuzzy",
+"REVIEW"
+],
+[
+"U07",
+"Pellbrook Roofing",
+"variant",
+"A04",
+"A04",
+"llm",
+"A04"
+],
+[
+"U08",
+"Pellbrook Plumbing",
+"look-alike",
+"NEW",
+"A04",
+"llm",
+"REVIEW"
+],
+[
+"U09",
+"Summit Quill Brewing",
+"variant",
+"A05",
+"A05",
+"rules",
+"A05"
+],
+[
+"U10",
+"Summit Quill Building Co",
+"variant",
+"A06",
+"A06",
+"llm",
+"A06"
+],
+[
+"U11",
+"Summit Quill Group",
+"fits two accounts",
+"REVIEW",
+"A05",
+"llm",
+"REVIEW"
+],
+[
+"U12",
+"Summit Quill Academy",
+"look-alike",
+"NEW",
+"A06",
+"llm",
+"REVIEW"
+],
+[
+"U13",
+"Orlen Lakes Package Corp",
+"typo",
+"A07",
+"A07",
+"fuzzy",
+"A07"
+],
+[
+"U14",
+"Orlen Lakes",
+"fits two accounts",
+"REVIEW",
+"A07",
+"llm",
+"REVIEW"
+],
+[
+"U15",
+"Orlen Lakes Paper",
+"variant",
+"A08",
+"A08",
+"fuzzy",
+"A08"
+],
+[
+"U16",
+"Orlen Lakes Marina",
+"look-alike",
+"NEW",
+"REVIEW",
+"llm",
+"REVIEW"
+],
+[
+"U17",
+"Fennel Street Vets",
+"variant",
+"A09",
+"A09",
+"llm",
+"A09"
+],
+[
+"U18",
+"Fennel Street Bakery",
+"look-alike",
+"NEW",
+"A09",
+"llm",
+"REVIEW"
+],
+[
+"U19",
+"Iron Moor Machining",
+"variant, changed domain",
+"A10",
+"A10",
+"llm",
+"REVIEW"
+],
+[
+"U20",
+"Silver Thrush Federal Credit Union",
+"variant",
+"A11",
+"A11",
+"llm",
+"A11"
+],
+[
+"U21",
+"Silver Thrush Realty",
+"look-alike",
+"NEW",
+"REVIEW",
+"llm",
+"REVIEW"
+],
+[
+"U22",
+"Harrowgate Bay Medical",
+"variant",
+"A12",
+"A12",
+"fuzzy",
+"A12"
+],
+[
+"U23",
+"Harrowgate Medical Supply",
+"look-alike",
+"NEW",
+"A12",
+"llm",
+"REVIEW"
+],
+[
+"U24",
+"Lone Juniper Fleet Service",
+"typo",
+"A13",
+"A13",
+"fuzzy",
+"A13"
+],
+[
+"U25",
+"Lone Juniper Grill",
+"look-alike",
+"NEW",
+"A13",
+"llm",
+"REVIEW"
+],
+[
+"U26",
+"Red Fallow Electrical",
+"variant",
+"A14",
+"A14",
+"llm",
+"A14"
+],
+[
+"U27",
+"Mapleden School Dist. 4",
+"variant",
+"A15",
+"A15",
+"fuzzy",
+"A15"
+],
+[
+"U28",
+"Mapleden School District 7",
+"look-alike",
+"NEW",
+"A15",
+"fuzzy",
+"REVIEW"
+],
+[
+"U29",
+"Prairie Lantern Electric Coop",
+"variant",
+"A16",
+"A16",
+"llm",
+"A16"
+],
+[
+"U30",
+"Coral Bend Seafood",
+"variant, free email",
+"A17",
+"A17",
+"llm",
+"REVIEW"
+],
+[
+"U31",
+"Coral Bend Scuba",
+"look-alike",
+"NEW",
+"REVIEW",
+"llm",
+"REVIEW"
+],
+[
+"U32",
+"Keldstone Valves",
+"variant",
+"A18",
+"A18",
+"llm",
+"A18"
+],
+[
+"U33",
+"Keldstone Masonry",
+"look-alike",
+"NEW",
+"A18",
+"llm",
+"REVIEW"
+],
+[
+"U34",
+"First Ember Solar Energy",
+"variant",
+"A19",
+"A19",
+"fuzzy",
+"A19"
+],
+[
+"U35",
+"Granite Wren Insurance Agcy",
+"variant",
+"A20",
+"A20",
+"fuzzy",
+"A20"
+],
+[
+"U36",
+"Baywick Boat Rentals",
+"separate company, shared domain",
+"NEW",
+"A21",
+"llm",
+"A21"
+],
+[
+"U37",
+"Twin Alders Hospital",
+"variant",
+"A22",
+"A22",
+"llm",
+"A22"
+],
+[
+"U38",
+"Twin Alders Pharmacy",
+"look-alike",
+"NEW",
+"A22",
+"llm",
+"REVIEW"
+],
+[
+"U39",
+"Hollis Verane",
+"variant",
+"A23",
+"A23",
+"llm",
+"A23"
+],
+[
+"U40",
+"Ever Green Office Cleaning",
+"look-alike",
+"NEW",
+"A24",
+"llm",
+"REVIEW"
+]
+]

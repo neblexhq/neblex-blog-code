@@ -1,0 +1,41 @@
+id,account,why
+U01,A01,variant
+U02,NEW,look-alike
+U03,A02,typo
+U04,NEW,look-alike
+U05,A03,"variant, free email"
+U06,NEW,look-alike
+U07,A04,variant
+U08,NEW,look-alike
+U09,A05,variant
+U10,A06,variant
+U11,UNSURE,fits two accounts
+U12,NEW,look-alike
+U13,A07,typo
+U14,UNSURE,fits two accounts
+U15,A08,variant
+U16,NEW,look-alike
+U17,A09,variant
+U18,NEW,look-alike
+U19,A10,"variant, changed domain"
+U20,A11,variant
+U21,NEW,look-alike
+U22,A12,variant
+U23,NEW,look-alike
+U24,A13,typo
+U25,NEW,look-alike
+U26,A14,variant
+U27,A15,variant
+U28,NEW,look-alike
+U29,A16,variant
+U30,A17,"variant, free email"
+U31,NEW,look-alike
+U32,A18,variant
+U33,NEW,look-alike
+U34,A19,variant
+U35,A20,variant
+U36,NEW,"separate company, shared domain"
+U37,A22,variant
+U38,NEW,look-alike
+U39,A23,variant
+U40,NEW,look-alike

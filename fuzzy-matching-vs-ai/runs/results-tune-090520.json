@@ -1,0 +1,1078 @@
+{
+ "rules only": {
+  "total": {
+   "right": 80,
+   "open": 40
+  },
+  "tasks": {
+   "phone": {
+    "right": 20
+   },
+   "email_ok": {
+    "right": 20
+   },
+   "state": {
+    "right": 20
+   },
+   "account": {
+    "right": 5,
+    "open": 15
+   },
+   "level": {
+    "right": 13,
+    "open": 7
+   },
+   "plausible": {
+    "open": 18,
+    "right": 2
+   }
+  },
+  "by_layer": {
+   "rules": {
+    "right": 80
+   }
+  },
+  "misses": [
+   [
+    "T01",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "account",
+    "want A02",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T03",
+    "account",
+    "want A03",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T03",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "account",
+    "want A04",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "account",
+    "want A05",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "account",
+    "want A06",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T08",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "account",
+    "want A08",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "plausible",
+    "want 0",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T11",
+    "account",
+    "want A09",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T11",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T12",
+    "account",
+    "want A10",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T12",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "account",
+    "want A11",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T15",
+    "account",
+    "want A13",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T15",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "account",
+    "want A14",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "account",
+    "want A15",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "level",
+    "want executive",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T18",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T18",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "level",
+    "want director",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ]
+  ],
+  "llm_calls": 0,
+  "llm_seconds": 0.0
+ },
+ "rules + fuzzy": {
+  "total": {
+   "right": 87,
+   "open": 33
+  },
+  "tasks": {
+   "phone": {
+    "right": 20
+   },
+   "email_ok": {
+    "right": 20
+   },
+   "state": {
+    "right": 20
+   },
+   "account": {
+    "right": 12,
+    "open": 8
+   },
+   "level": {
+    "right": 13,
+    "open": 7
+   },
+   "plausible": {
+    "open": 18,
+    "right": 2
+   }
+  },
+  "by_layer": {
+   "rules": {
+    "right": 80
+   },
+   "fuzzy": {
+    "right": 7
+   }
+  },
+  "misses": [
+   [
+    "T01",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T03",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "account",
+    "want A04",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "account",
+    "want A06",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T08",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "plausible",
+    "want 0",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T11",
+    "account",
+    "want A09",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T11",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T12",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "account",
+    "want A11",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T15",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "account",
+    "want A14",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "level",
+    "want staff",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "account",
+    "want A15",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "level",
+    "want executive",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T18",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "level",
+    "want director",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "plausible",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ]
+  ],
+  "llm_calls": 0,
+  "llm_seconds": 0.0
+ },
+ "all three": {
+  "total": {
+   "right": 115,
+   "open": 1,
+   "wrong": 4
+  },
+  "tasks": {
+   "phone": {
+    "right": 20
+   },
+   "email_ok": {
+    "right": 20
+   },
+   "state": {
+    "right": 20
+   },
+   "account": {
+    "right": 18,
+    "open": 1,
+    "wrong": 1
+   },
+   "level": {
+    "right": 17,
+    "wrong": 3
+   },
+   "plausible": {
+    "right": 20
+   }
+  },
+  "by_layer": {
+   "rules": {
+    "right": 80
+   },
+   "llm": {
+    "right": 28,
+    "wrong": 4
+   },
+   "fuzzy": {
+    "right": 7
+   }
+  },
+  "misses": [
+   [
+    "T05",
+    "level",
+    "want staff",
+    "got manager",
+    "llm"
+   ],
+   [
+    "T10",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "llm"
+   ],
+   [
+    "T14",
+    "account",
+    "want NEW",
+    "got A12",
+    "llm"
+   ],
+   [
+    "T17",
+    "level",
+    "want executive",
+    "got unknown",
+    "llm"
+   ],
+   [
+    "T20",
+    "level",
+    "want director",
+    "got manager",
+    "llm"
+   ]
+  ],
+  "llm_calls": 18,
+  "llm_seconds": 15.9
+ },
+ "llm only": {
+  "total": {
+   "open": 42,
+   "right": 68,
+   "wrong": 10
+  },
+  "tasks": {
+   "phone": {
+    "open": 20
+   },
+   "email_ok": {
+    "open": 20
+   },
+   "state": {
+    "right": 20
+   },
+   "account": {
+    "right": 13,
+    "wrong": 5,
+    "open": 2
+   },
+   "level": {
+    "right": 16,
+    "wrong": 4
+   },
+   "plausible": {
+    "right": 19,
+    "wrong": 1
+   }
+  },
+  "by_layer": {
+   "llm": {
+    "right": 68,
+    "wrong": 10
+   }
+  },
+  "misses": [
+   [
+    "T01",
+    "phone",
+    "want +16145550101",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T01",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "phone",
+    "want +12065550102",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T02",
+    "account",
+    "want A02",
+    "got A24",
+    "llm"
+   ],
+   [
+    "T03",
+    "phone",
+    "want +15155550103",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T03",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "phone",
+    "want +13035550104",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T04",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "phone",
+    "want +17205550105",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T05",
+    "level",
+    "want staff",
+    "got director",
+    "llm"
+   ],
+   [
+    "T06",
+    "phone",
+    "want +13035550106",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T06",
+    "account",
+    "want A06",
+    "got A04",
+    "llm"
+   ],
+   [
+    "T07",
+    "phone",
+    "want INVALID",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T07",
+    "email_ok",
+    "want 0",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T08",
+    "phone",
+    "want +13135550108",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T08",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "phone",
+    "want +13135550109",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T09",
+    "account",
+    "want A08",
+    "got A07",
+    "llm"
+   ],
+   [
+    "T10",
+    "phone",
+    "want +14075550110",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T10",
+    "account",
+    "want NEW",
+    "got A21",
+    "llm"
+   ],
+   [
+    "T10",
+    "plausible",
+    "want 0",
+    "got 1",
+    "llm"
+   ],
+   [
+    "T11",
+    "phone",
+    "want +18025550111",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T11",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T12",
+    "phone",
+    "want +14125550112",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T12",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "phone",
+    "want +16155550113",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T13",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "phone",
+    "want +16175550114",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T14",
+    "account",
+    "want NEW",
+    "got A12",
+    "llm"
+   ],
+   [
+    "T15",
+    "phone",
+    "want +15125550115",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T15",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "phone",
+    "want +16025550116",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T16",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "phone",
+    "want +15035550117",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T17",
+    "level",
+    "want executive",
+    "got unknown",
+    "llm"
+   ],
+   [
+    "T18",
+    "phone",
+    "want +12125550118",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T18",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T18",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "llm"
+   ],
+   [
+    "T19",
+    "phone",
+    "want +14155550119",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T19",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T19",
+    "account",
+    "want NEW",
+    "got REVIEW",
+    "llm"
+   ],
+   [
+    "T19",
+    "level",
+    "want unknown",
+    "got staff",
+    "llm"
+   ],
+   [
+    "T20",
+    "phone",
+    "want +17025550120",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "email_ok",
+    "want 1",
+    "got REVIEW",
+    "-"
+   ],
+   [
+    "T20",
+    "level",
+    "want director",
+    "got manager",
+    "llm"
+   ]
+  ],
+  "llm_calls": 20,
+  "llm_seconds": 28.5
+ }
+}

@@ -1,0 +1,22 @@
+U02 | Tarnwood Trading Inc | look-alike | NEW | A01 | llm | REVIEW
+U04 | Blue Marlin Logistics | look-alike | NEW | A02 | fuzzy | REVIEW
+U05 | Cedar Vane Dental Grp | variant, free email | A03 | A03 | fuzzy | REVIEW
+U06 | Cedar Vale Dental Group | look-alike | NEW | A03 | fuzzy | REVIEW
+U08 | Pellbrook Plumbing | look-alike | NEW | A04 | llm | REVIEW
+U11 | Summit Quill Group | fits two accounts | REVIEW | A05 | llm | REVIEW
+U12 | Summit Quill Academy | look-alike | NEW | A06 | llm | REVIEW
+U14 | Orlen Lakes | fits two accounts | REVIEW | A07 | llm | REVIEW
+U16 | Orlen Lakes Marina | look-alike | NEW | REVIEW | llm | REVIEW
+U18 | Fennel Street Bakery | look-alike | NEW | A09 | llm | REVIEW
+U19 | Iron Moor Machining | variant, changed domain | A10 | A10 | llm | REVIEW
+U21 | Silver Thrush Realty | look-alike | NEW | REVIEW | llm | REVIEW
+U23 | Harrowgate Medical Supply | look-alike | NEW | A12 | llm | REVIEW
+U25 | Lone Juniper Grill | look-alike | NEW | A13 | llm | REVIEW
+U28 | Mapleden School District 7 | look-alike | NEW | A15 | fuzzy | REVIEW
+U30 | Coral Bend Seafood | variant, free email | A17 | A17 | llm | REVIEW
+U31 | Coral Bend Scuba | look-alike | NEW | REVIEW | llm | REVIEW
+U33 | Keldstone Masonry | look-alike | NEW | A18 | llm | REVIEW
+U36 | Baywick Boat Rentals | separate company, shared domain | NEW | A21 | llm | A21
+U38 | Twin Alders Pharmacy | look-alike | NEW | A22 | llm | REVIEW
+U40 | Ever Green Office Cleaning | look-alike | NEW | A24 | llm | REVIEW
+{'without': {'right': 22, 'wrong': 15, 'review': 3}, 'with': {'right': 21, 'review': 18, 'wrong': 1}} LLM calls 40 by layer {'fuzzy': 13, 'llm': 26, 'rules': 1}
