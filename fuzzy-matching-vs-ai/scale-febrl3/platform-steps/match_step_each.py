@@ -1,4 +1,4 @@
-# Neblex Code step (Python, All records). Standard library only. Same logic as scale.py:
+# Python code step, one item at a time. Standard library only. Same logic as scale.py:
 # normalize, block, rules, fuzzy score with the frozen thresholds, and the LLM request for the pairs in between.
 import json, re
 from itertools import combinations
