@@ -1,0 +1,85 @@
+{
+ "split": "test",
+ "abt_products": 529,
+ "true_pairs": 540,
+ "candidate_pairs": 2645,
+ "blocking_recall": 0.9019,
+ "pipeline_llm": {
+  "calls": 2292,
+  "seconds": 2009.5218698978424
+ },
+ "results": {
+  "rules only": {
+   "found": 305,
+   "review_false": 2150,
+   "review_true": 182,
+   "false_match": 8,
+   "missed": 53,
+   "precision": 0.9744,
+   "recall": 0.5648,
+   "review": 2332
+  },
+  "rules + fuzzy": {
+   "found": 305,
+   "review_false": 2110,
+   "review_true": 182,
+   "false_match": 8,
+   "missed": 53,
+   "precision": 0.9744,
+   "recall": 0.5648,
+   "review": 2292
+  },
+  "all three": {
+   "found": 446,
+   "false_match": 72,
+   "missed": 94,
+   "precision": 0.861,
+   "recall": 0.8259,
+   "review": 0
+  },
+  "all three + second field": {
+   "found": 318,
+   "review_true": 128,
+   "false_match": 13,
+   "missed": 94,
+   "review_false": 59,
+   "precision": 0.9607,
+   "recall": 0.5889,
+   "review": 187
+  }
+ },
+ "all_three_matches_by_layer": {
+  "rules": {
+   "found": 305,
+   "false_match": 8
+  },
+  "llm": {
+   "found": 141,
+   "false_match": 64
+  }
+ },
+ "llm_only_sample": {
+  "pairs": 1000,
+  "true_pairs": 208,
+  "llm_only": {
+   "found": 180,
+   "false_match": 23,
+   "missed": 28,
+   "precision": 0.8867,
+   "recall": 0.8654,
+   "review": 0
+  },
+  "all_three_same_pairs": {
+   "found": 189,
+   "false_match": 26,
+   "missed": 19,
+   "precision": 0.8791,
+   "recall": 0.9087,
+   "review": 0
+  }
+ },
+ "llm_total": {
+  "calls": 2437,
+  "seconds": 2342.1600375175476
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "split": "test",
+ "pairs": 3092,
+ "positives": 1236,
+ "pipeline_llm": {
+  "calls": 2251,
+  "seconds": 1640.426304101944
+ },
+ "llm_total": {
+  "calls": 3092,
+  "seconds": 2101.563230037689
+ },
+ "results": {
+  "rules only": {
+   "positives_identical": {
+    "n": 792,
+    "found": 792,
+    "review": 0,
+    "recall": 1.0
+   },
+   "positives_visible": {
+    "n": 214,
+    "found": 30,
+    "review": 184,
+    "recall": 0.1402
+   },
+   "positives_invisible": {
+    "n": 230,
+    "found": 0,
+    "review": 230,
+    "recall": 0.0
+   },
+   "positives_all": {
+    "n": 1236,
+    "found": 822,
+    "review": 414,
+    "recall": 0.665
+   },
+   "false_matches": {
+    "random": 0,
+    "hard_string": 11,
+    "same_block": 6,
+    "total": 17
+   },
+   "negatives_review": 1839,
+   "precision": 0.9797
+  },
+  "rules + fuzzy": {
+   "positives_identical": {
+    "n": 792,
+    "found": 792,
+    "review": 0,
+    "recall": 1.0
+   },
+   "positives_visible": {
+    "n": 214,
+    "found": 31,
+    "review": 183,
+    "recall": 0.1449
+   },
+   "positives_invisible": {
+    "n": 230,
+    "found": 1,
+    "review": 229,
+    "recall": 0.0043
+   },
+   "positives_all": {
+    "n": 1236,
+    "found": 824,
+    "review": 412,
+    "recall": 0.6667
+   },
+   "false_matches": {
+    "random": 0,
+    "hard_string": 11,
+    "same_block": 6,
+    "total": 17
+   },
+   "negatives_review": 1839,
+   "precision": 0.9798
+  },
+  "all three": {
+   "positives_identical": {
+    "n": 792,
+    "found": 792,
+    "review": 0,
+    "recall": 1.0
+   },
+   "positives_visible": {
+    "n": 214,
+    "found": 198,
+    "review": 5,
+    "recall": 0.9252
+   },
+   "positives_invisible": {
+    "n": 230,
+    "found": 21,
+    "review": 24,
+    "recall": 0.0913
+   },
+   "positives_all": {
+    "n": 1236,
+    "found": 1011,
+    "review": 29,
+    "recall": 0.818
+   },
+   "false_matches": {
+    "random": 0,
+    "hard_string": 68,
+    "same_block": 36,
+    "total": 104
+   },
+   "negatives_review": 488,
+   "precision": 0.9067
+  },
+  "llm only": {
+   "positives_identical": {
+    "n": 792,
+    "found": 792,
+    "review": 0,
+    "recall": 1.0
+   },
+   "positives_visible": {
+    "n": 214,
+    "found": 198,
+    "review": 5,
+    "recall": 0.9252
+   },
+   "positives_invisible": {
+    "n": 230,
+    "found": 21,
+    "review": 24,
+    "recall": 0.0913
+   },
+   "positives_all": {
+    "n": 1236,
+    "found": 1011,
+    "review": 29,
+    "recall": 0.818
+   },
+   "false_matches": {
+    "random": 0,
+    "hard_string": 68,
+    "same_block": 36,
+    "total": 104
+   },
+   "negatives_review": 488,
+   "precision": 0.9067
+  }
+ },
+ "all_three_matches_by_layer": {
+  "llm": {
+   "found": 187,
+   "false_match": 87
+  },
+  "rules": {
+   "found": 822,
+   "false_match": 17
+  },
+  "fuzzy": {
+   "found": 2
+  }
+ }
+}

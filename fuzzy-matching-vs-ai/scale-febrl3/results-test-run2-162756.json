@@ -1,0 +1,89 @@
+{
+ "split": "test",
+ "records": 2500,
+ "true_pairs": 3217,
+ "candidate_pairs": 7068,
+ "blocking_recall": 0.9851,
+ "pipeline_llm": {
+  "calls": 674,
+  "seconds": 569.9318668842316
+ },
+ "pipeline_seconds": 570.4,
+ "results": {
+  "rules only": {
+   "review_false": 3899,
+   "review_true": 2214,
+   "found": 955,
+   "missed": 48,
+   "precision": 1.0,
+   "recall": 0.2969,
+   "review": 6113
+  },
+  "rules + fuzzy": {
+   "review_false": 555,
+   "found": 3044,
+   "review_true": 119,
+   "missed": 54,
+   "precision": 1.0,
+   "recall": 0.9462,
+   "review": 674
+  },
+  "all three": {
+   "found": 3062,
+   "missed": 155,
+   "precision": 1.0,
+   "recall": 0.9518,
+   "review": 0
+  },
+  "all three + second field": {
+   "found": 2936,
+   "review_true": 126,
+   "missed": 155,
+   "precision": 1.0,
+   "recall": 0.9127,
+   "review": 126
+  },
+  "splink": {
+   "found": 3166,
+   "false_match": 9,
+   "missed": 51,
+   "precision": 0.9972,
+   "recall": 0.9841,
+   "review": 0
+  }
+ },
+ "all_three_matches_by_layer": {
+  "fuzzy": {
+   "found": 2089
+  },
+  "rules": {
+   "found": 955
+  },
+  "llm": {
+   "found": 18
+  }
+ },
+ "llm_only_sample": {
+  "pairs": 1000,
+  "true_pairs": 430,
+  "llm_only": {
+   "found": 231,
+   "missed": 199,
+   "precision": 1.0,
+   "recall": 0.5372,
+   "review": 0
+  },
+  "all_three_same_pairs": {
+   "found": 415,
+   "missed": 15,
+   "precision": 1.0,
+   "recall": 0.9651,
+   "review": 0
+  },
+  "llm_calls_new": 899
+ },
+ "llm_total": {
+  "calls": 1573,
+  "seconds": 1515.3763949871063
+ }
+}
